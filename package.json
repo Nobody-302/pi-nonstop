@@ -1,0 +1,58 @@
+{
+  "name": "pi-nonstop",
+  "version": "0.1.0",
+  "description": "Lets Pi work through approved goals unattended, with a real check behind every step and a report at the end",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nobody-302",
+  "homepage": "https://github.com/Nobody-302/pi-nonstop#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nobody-302/pi-nonstop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nobody-302/pi-nonstop/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "autonomous",
+    "agent-loop",
+    "goals"
+  ],
+  "files": [
+    "src",
+    "agents",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "subagents": {
+      "agents": [
+        "./agents"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "typebox": "*",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
