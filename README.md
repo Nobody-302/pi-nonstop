@@ -1,5 +1,7 @@
 # pi-nonstop
 
+> **Early version.** It works in my tests, but so far only on Windows and with Pi 1.12. If something breaks or is confusing, please [report it](https://github.com/Nobody-302/pi-nonstop/issues/new/choose). Ideas are welcome too.
+
 Works on a project while you are away, and stops when the work is done instead of inventing more.
 
 You agree on goals first. Each goal has a command that proves it. After `/nonstop go` Pi works through them on its own git branch, one commit per step, and writes a report you can read when you are back.
